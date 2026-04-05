@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+xgboost
+tensorflow
+keras
+nltk
+spacy
+fastapi
+uvicorn
+python-dotenv
+mlflow
+wandb
+pymongo
+psycopg2-binary
+httpx

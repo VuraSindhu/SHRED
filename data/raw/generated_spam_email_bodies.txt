@@ -1,0 +1,204 @@
+# Generated Spam Email Bodies for Testing
+# Format: Each block is one sample. Copy only the BODY lines into your app.
+
+=== SPAM_001 ===
+SUBJECT: Vendor profile update required before 5 PM
+BODY:
+Hi team,
+Your supplier account is temporarily flagged due to incomplete tax details.
+To avoid payment hold on this cycle, confirm your profile now:
+https://billing-vendor-sync.example/confirm
+If not completed today, outgoing transfers will be delayed 14 business days.
+
+=== SPAM_002 ===
+SUBJECT: Shared payroll correction sheet
+BODY:
+I uploaded the payroll adjustment list for your department.
+Please review your row and approve by signing in here:
+https://drive-access-secure.example/sheet
+If you do not approve before midnight, salary correction will move to next month.
+
+=== SPAM_003 ===
+SUBJECT: Voice message could not be delivered
+BODY:
+You have 1 missed encrypted voicemail from Legal Desk.
+Playback expires in 27 minutes due to privacy policy.
+Listen now:
+https://voice-portal-auth.example/play
+
+=== SPAM_004 ===
+SUBJECT: Security patch deployment window
+BODY:
+IT noticed unusual login attempts against your mailbox.
+Install the emergency mailbox patch to keep access active:
+https://mail-fix-center.example/update
+Failure to patch in 30 minutes may trigger automatic account suspension.
+
+=== SPAM_005 ===
+SUBJECT: Final notice - cloud storage overuse
+BODY:
+Your mailbox is at 99.2% capacity.
+Incoming contracts will bounce unless you expand quota immediately.
+Upgrade storage now:
+https://outlook-storage-plan.example/upgrade
+
+=== SPAM_006 ===
+SUBJECT: New compliance training exemption
+BODY:
+You are eligible to skip this quarter's mandatory compliance training.
+Claim exemption token here:
+https://hr-learning-waiver.example/claim
+Token expires after first view.
+
+=== SPAM_007 ===
+SUBJECT: Shipment dispute attached
+BODY:
+Good day,
+A dispute was filed for shipment #A94-77 with your company listed as signer.
+Open evidence pack and submit your response:
+https://freight-claim-review.example/case
+No response in 12 hours means auto-admission of liability.
+
+=== SPAM_008 ===
+SUBJECT: Team bonus release authorization
+BODY:
+Finance approved your team's performance bonus.
+Manager action is pending your identity confirmation.
+Confirm and release funds:
+https://corp-bonus-approval.example/login
+
+=== SPAM_009 ===
+SUBJECT: Domain ownership challenge
+BODY:
+We received an external transfer request for your business domain.
+To keep ownership, complete challenge verification:
+https://domain-lock-alert.example/verify
+If ignored, DNS may be reassigned automatically.
+
+=== SPAM_010 ===
+SUBJECT: New board meeting agenda
+BODY:
+The board chair added confidential agenda notes for tomorrow.
+View restricted document:
+https://boardroom-share-secure.example/open
+Access denied after one hour for unconfirmed members.
+
+=== SPAM_011 ===
+SUBJECT: Chargeback initiated on your merchant profile
+BODY:
+A cardholder opened a high-priority chargeback against your account.
+Upload proof of delivery immediately:
+https://merchant-resolution.example/respond
+Case will close permanently in 2 hours.
+
+=== SPAM_012 ===
+SUBJECT: MFA reset request from Nairobi location
+BODY:
+We detected a multi-factor reset request from an untrusted device.
+If this was not you, lock your account instantly:
+https://id-lockdown.example/protect
+Ignore this message only if you approved the reset.
+
+=== SPAM_013 ===
+SUBJECT: Updated executive NDA package
+BODY:
+Please sign the revised NDA package before document circulation.
+E-sign link:
+https://signature-vault.example/start
+Unsiged copies will be treated as refusal and escalated.
+
+=== SPAM_014 ===
+SUBJECT: Internal ticket #78412 reopened
+BODY:
+Your previously resolved IT ticket has been reopened with critical severity.
+Review technical report and acknowledge ownership:
+https://helpdesk-priority.example/ticket
+Reassignment occurs automatically after 20 minutes.
+
+=== SPAM_015 ===
+SUBJECT: Quarterly tax refund confirmation
+BODY:
+You are due a corporate tax refund adjustment.
+Confirm banking details to receive transfer:
+https://tax-refund-gateway.example/confirm
+Unconfirmed refunds are returned to treasury queue.
+
+=== SPAM_016 ===
+SUBJECT: Data room invitation pending
+BODY:
+A confidential data room invite from M and A counsel is waiting.
+Enter your corporate email and temporary passcode:
+https://deal-room-access.example/invite
+Invitation expires today at 18:00 local time.
+
+=== SPAM_017 ===
+SUBJECT: Contract redline mismatch detected
+BODY:
+Automated review found a redline mismatch in your signed agreement.
+Open corrected version and re-approve now:
+https://contract-sync.example/review
+If skipped, procurement will freeze purchase orders.
+
+=== SPAM_018 ===
+SUBJECT: HR direct deposit verification
+BODY:
+Banking partner requires one-time direct deposit verification.
+Submit employee portal credentials here:
+https://deposit-verify-hr.example/check
+Failure may interrupt your next payroll transfer.
+
+=== SPAM_019 ===
+SUBJECT: Incident report package encrypted
+BODY:
+Your incident report files were encrypted for policy compliance.
+Decrypt package with your mailbox credentials:
+https://secure-incident-decrypt.example/open
+Do not forward this email due to legal hold restrictions.
+
+=== SPAM_020 ===
+SUBJECT: Team calendar conflict override
+BODY:
+A high-priority client call conflicts with your blocked calendar time.
+Approve override to keep meeting slot:
+https://calendar-override.example/approve
+No action means your seat is released.
+
+=== SPAM_021 ===
+SUBJECT: Certificate renewal failure
+BODY:
+SSL certificate renewal failed for your assigned service.
+Re-authenticate to prevent service outage:
+https://cert-renew-now.example/login
+Downtime prevention window closes in 15 minutes.
+
+=== SPAM_022 ===
+SUBJECT: Emergency travel reimbursement queue
+BODY:
+Your travel reimbursement was flagged for urgent manual release.
+Verify receipt details and card endpoint:
+https://expense-fasttrack.example/process
+Claims not verified today will be archived.
+
+=== SPAM_023 ===
+SUBJECT: Payment token expired for supplier portal
+BODY:
+Your supplier payment token expired unexpectedly.
+Generate a replacement token:
+https://supplier-pay-token.example/new
+Pending invoices will remain unpaid until token refresh.
+
+=== SPAM_024 ===
+SUBJECT: Collaboration workspace transfer
+BODY:
+Your project workspace is being transferred to a new tenant.
+Authenticate to preserve files and comments:
+https://workspace-migrate.example/continue
+Unverified workspaces are deleted after migration window.
+
+=== SPAM_025 ===
+SUBJECT: Legal hold receipt acknowledgment
+BODY:
+This is a mandatory acknowledgment for legal hold receipt.
+Confirm your identity and sign acknowledgment:
+https://legal-hold-confirm.example/sign
+Escalation to department head occurs for non-response.
